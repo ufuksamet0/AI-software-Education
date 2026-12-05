@@ -34,3 +34,6 @@ mod tests {
         assert_eq!(validate(&spec), Err(RunError::InvalidPath));
     }
 }
+
+#[cfg(target_os = "windows")]
+pub mod windows;
