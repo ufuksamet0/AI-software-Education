@@ -1,0 +1,4 @@
+[package]
+name = "education-execution"
+version.workspace = true
+edition.workspace = true
