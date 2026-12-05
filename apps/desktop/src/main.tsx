@@ -1,0 +1,4 @@
+import {createRoot} from "react-dom/client";
+import {useState} from "react";
+function App(){const [mode,setMode]=useState<"home"|"learning"|"project">("home");return <main><h1>AI Software Education</h1>{mode==="home"?<><button onClick={()=>setMode("learning")}>Start / continue learning</button><button onClick={()=>setMode("project")}>New project</button></>:<><button onClick={()=>setMode("home")}>Back</button><h2>{mode==="learning"?"Learning":"Project"} workspace</h2><p>Prototype — curriculum and execution not connected.</p><section style={{display:"flex",gap:16}}><label>Student<textarea aria-label="Student code"/></label><label>AI demonstration<textarea aria-label="AI demonstration" readOnly value=""/></label></section></>}</main>}
+createRoot(document.getElementById("root")!).render(<App/>);
