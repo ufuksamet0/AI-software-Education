@@ -1,3 +1,4 @@
+mod job;
 use crate::{RunError, RunEvent, RunSpec, SandboxBackend, validate};
 
 /// Placeholder until OS isolation is implemented and independently tested.
