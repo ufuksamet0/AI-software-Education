@@ -1,0 +1,9 @@
+[package]
+name = "education-desktop"
+version.workspace = true
+edition.workspace = true
+[build-dependencies]
+tauri-build = "2"
+[dependencies]
+tauri = "2"
+education-contracts = { path = "../../../crates/contracts" }
