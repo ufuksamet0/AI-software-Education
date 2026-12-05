@@ -1,3 +1,4 @@
+mod app_container;
 mod job;
 use crate::{RunError, RunEvent, RunSpec, SandboxBackend, validate};
 
